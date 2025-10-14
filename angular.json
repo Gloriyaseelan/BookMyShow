@@ -5,7 +5,8 @@
   "projects": {
     "book": {
       "projectType": "application",
-      "schematics": {        "@schematics/angular:component": {
+      "schematics": {
+        "@schematics/angular:component": {
           "style": "scss"
         }
       },
@@ -16,7 +17,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:application",
           "options": {
-            "outputPath": "dist/book/browser",
+            "outputPath": "dist/book",
             "index": "src/index.html",
             "browser": "src/main.ts",
             "polyfills": [
@@ -64,7 +65,7 @@
             }
           },
           "defaultConfiguration": "production"
-      },
+        },
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
