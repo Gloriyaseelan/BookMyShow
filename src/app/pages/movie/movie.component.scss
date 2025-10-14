@@ -1,0 +1,65 @@
+.innerContainer {
+    width: 80%;
+    margin: auto;
+}
+
+.wraper {
+    display: flex;
+    // grid-gap: 100px;
+    gap: 100px;
+    align-items: center;
+    padding: 4%;
+    color: white;
+    // width: 50%;
+    // margin: auto;
+}
+
+.movieImg {
+    width: 20%;
+}
+
+.movieContent {
+    width: 60%;
+}
+
+.rate {
+    display: flex;
+    gap: 10%;
+}
+
+.time {
+    display: flex;
+    gap: 10%;
+}
+
+img {
+    border-radius: 24px;
+    width: 261px;
+    height: 392px;
+}
+
+.bookTicket {
+    height: 50px;
+    background-color: rgb(248, 68, 100);
+    color: white;
+    border-radius: 10px;
+}
+
+@media (max-width:999px) {
+    .wraper {
+        display: flex;
+        // flex-wrap: wrap;
+        width: 60rem;
+    }
+}
+
+@media only screen and (max-width: 1000px) {
+
+    // .wholeContainer,
+    // .wraper {
+    //     width: 80rem;
+    // }
+    .wholeContainer {
+        width: 80rem;
+    }
+}
