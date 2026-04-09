@@ -3,7 +3,7 @@ import { LocationComponent } from '../location/location.component';
 import { MatDialog } from '@angular/material/dialog';
 import { MatIcon } from '@angular/material/icon';
 import { Router, ActivatedRoute } from '@angular/router';
-import { CommonService } from '../../common.service';
+import { CommonService } from '../../services/common.service';
 import { CommonModule } from '@angular/common';
 
 @Component({

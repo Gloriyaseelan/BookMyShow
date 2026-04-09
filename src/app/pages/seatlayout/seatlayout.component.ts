@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { CommonService } from '../../common.service';
+import { CommonService } from '../../services/common.service';
 import { ActivatedRoute, Router } from '@angular/router';
 import { MatDialog } from '@angular/material/dialog';
 import { BookseatComponent } from '../bookseat/bookseat.component';

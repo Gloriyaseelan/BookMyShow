@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { Router } from '@angular/router';
-import { CommonService } from '../../common.service';
+import { CommonService } from '../../services/common.service';
 import { CommonModule } from '@angular/common';
 import {MatCard} from '@angular/material/card'
 

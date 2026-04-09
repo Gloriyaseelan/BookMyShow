@@ -3,7 +3,7 @@ import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import {MatDialog} from '@angular/material/dialog'
 import {MatIcon} from '@angular/material/icon'
-import { CommonService } from './common.service';
+import { CommonService } from './services/common.service';
 import { LocationComponent } from './pages/location/location.component';
 
 @Component({
